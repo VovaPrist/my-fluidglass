@@ -1,0 +1,18 @@
+/* src/index.css */
+html, body, #root {
+  margin: 10px;
+  padding: 0;
+  height: 100%;
+}
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+}
+.header-text:hover {
+  color: rgba(255, 255, 255, 0.3);
+  cursor: pointer;
+  transform: scale(1.0);
+  letter-spacing: 0.5vh;
+}

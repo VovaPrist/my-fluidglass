@@ -1,0 +1,6 @@
+header items stay where they are when oppened
+smooth transition on letter spacing
+right distance between items
+
+hover scale
+when in closed state allow hovering when oppened dissallow
